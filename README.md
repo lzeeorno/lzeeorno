@@ -10,13 +10,29 @@ I am a PhD candidate in Computer Science at the University of Macau, expecting t
 
 ## Selected Publications
 
-- **TopoMamba: Topology-Aware Scanning and Fusion for Segmenting Heterogeneous Medical Visual Media** — ACM Multimedia, 2026 · First author · [Paper](https://doi.org/10.1145/3767308.3835246) · [Code](https://github.com/lzeeorno/TopoMamba)
-- **Seeing Text Clearly in the Dark: Unifying Localization and Enhancement via Deep Morphological Synergy** — IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026 (Early Access) · Co-author · [Paper](https://doi.org/10.1109/TPAMI.2026.3753279)
-- **Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation** — AAAI, 2026 · Co-author · [Paper](https://doi.org/10.1609/aaai.v40i15.38301)
-- **HBFormer: A Hybrid-Bridge Transformer for Microtumor and Miniature Organ Segmentation** — IEEE BIBM, 2025 · First author · [Paper](https://doi.org/10.1109/BIBM66473.2025.11357226) · [Code](https://github.com/lzeeorno/HBFormer-AFFSegNet)
-- **MPCM-RRG: Multi-modal Prompt Collaboration Mechanism for Radiology Report Generation** — Journal of Biomedical Informatics, 2025 · Co-author · [Paper](https://doi.org/10.1016/j.jbi.2025.104912)
-- **Adaptive Skeleton Prompt Tuning for Cross-Dataset 3D Human Pose Estimation** — IEEE ICASSP, 2025 · Co-author · [Paper](https://doi.org/10.1109/ICASSP49660.2025.10890436)
-- **SMAFormer: Synergistic Multi-Attention Transformer for Medical Image Segmentation** — IEEE BIBM, 2024 · First author · [Paper](https://doi.org/10.1109/BIBM62325.2024.10822736) · [Code](https://github.com/lzeeorno/SMAFormer)
+### 2027
+
+- **MedUAD: Task-aware unsupervised continual learning for multimodal medical anomaly detection** — Pattern Recognition (published online in 2026) · Co-author · [DOI](https://doi.org/10.1016/j.patcog.2026.114806)
+
+### 2026
+
+- **TopoMamba: Topology-Aware Scanning and Fusion for Segmenting Heterogeneous Medical Visual Media** — ACM Multimedia · First author · [DOI](https://doi.org/10.1145/3767308.3835246) · [Code](https://github.com/lzeeorno/TopoMamba)
+- **Seeing Text Clearly in the Dark: Unifying Localization and Enhancement via Deep Morphological Synergy** — IEEE Transactions on Pattern Analysis and Machine Intelligence (Early Access) · Co-author · [DOI](https://doi.org/10.1109/TPAMI.2026.3753279)
+- **ScribbleDose: Scribble-Guided Dose Prediction in Radiotherapy** — MICCAI · Co-author · [DOI](https://doi.org/10.1007/978-3-032-38260-3_47) · [Code](https://github.com/iCherishxixixi/ScribbleDose)
+- **Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation** — AAAI · Co-author · [DOI](https://doi.org/10.1609/aaai.v40i15.38301)
+
+### 2025
+
+- **HBFormer: A Hybrid-Bridge Transformer for Microtumor and Miniature Organ Segmentation** — IEEE BIBM · First author · [DOI](https://doi.org/10.1109/BIBM66473.2025.11357226) · [Code](https://github.com/lzeeorno/HBFormer-AFFSegNet)
+- **HAFT: Hierarchical Attentional Fusion Transformer for Adaptive Feature Fusion in Medical Image Segmentation** — IEEE BIBM · Co-author · [DOI](https://doi.org/10.1109/BIBM66473.2025.11356858) · [Code](https://github.com/QuincyQAQ/HAFT)
+- **DGLL: A Hybrid Global-Local Feature Learning Network for Precise Tooth Landmark Detection** — IEEE BIBM · Co-author · [DOI](https://doi.org/10.1109/BIBM66473.2025.11356721)
+- **MPCM-RRG: Multi-modal Prompt Collaboration Mechanism for Radiology Report Generation** — Journal of Biomedical Informatics · Co-author · [DOI](https://doi.org/10.1016/j.jbi.2025.104912)
+- **Adaptive Skeleton Prompt Tuning for Cross-Dataset 3D Human Pose Estimation** — IEEE ICASSP · Co-author · [DOI](https://doi.org/10.1109/ICASSP49660.2025.10890436)
+- **Underwater Image Restoration via Polymorphic Large Kernel CNNs** — IEEE ICASSP · Co-author · [DOI](https://doi.org/10.1109/ICASSP49660.2025.10890803) · [Code](https://github.com/CXH-Research/UIR-PolyKernel)
+
+### 2024
+
+- **SMAFormer: Synergistic Multi-Attention Transformer for Medical Image Segmentation** — IEEE BIBM · First author · [DOI](https://doi.org/10.1109/BIBM62325.2024.10822736) · [Code](https://github.com/lzeeorno/SMAFormer)
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
