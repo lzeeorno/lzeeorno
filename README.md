@@ -4,7 +4,9 @@ I am a PhD candidate in Computer Science at the University of Macau, expecting t
 
 **I am looking for funded postdoctoral positions starting between July and September 2027** in medical imaging AI, computer vision, or image restoration. I also welcome conversations about research collaboration and reproducibility. [Email me](mailto:yc37950@um.edu.mo)
 
-[Personal Homepage](https://lzeeorno.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=e_sJH2QAAAAJ) · [LinkedIn](https://www.linkedin.com/in/zhengfuchen/) · [ORCID](https://orcid.org/0009-0001-8589-7026)
+**Academic homepage** · [中文](https://lzeeorno.github.io/zh/) · [English](https://lzeeorno.github.io/) · [All publications](https://lzeeorno.github.io/publications/)
+
+[Google Scholar](https://scholar.google.com/citations?user=e_sJH2QAAAAJ) · [LinkedIn](https://www.linkedin.com/in/zhengfuchen/) · [ORCID](https://orcid.org/0009-0001-8589-7026)
 
 ## Selected Publications
 
