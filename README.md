@@ -1,15 +1,20 @@
-- 🔭 I’m currently working on **machine learning and computer vision research**.
-- 🌱 I’m currently learning **deep learning, representation learning, and model adaptation techniques**.
-- 👯 I’m interested in collaborating on **research topics in machine learning and computer vision**.
-- 🤝 I’m open to discussions on **research ideas, reproducibility, and academic writing**.
-- 📝 I occasionally write notes on **machine learning and computer vision**.
+# Fuchen Zheng
 
-<!-- Personal links, project summaries, ORCiD, personal homepage, and social profiles are intentionally omitted for double-blind review. -->
+I am a PhD candidate in Computer Science at the University of Macau, expecting to graduate in June 2027. My research focuses on label-efficient medical image segmentation, image restoration, and test-time adaptation. I also work on multimodal learning for radiology report generation. At the Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, I developed a prototype for liver tumor needle trajectory planning and contributed to medical image registration and software for interventional robotics.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-   <!-- Contact information is omitted for double-blind review. -->
-</p>
+**I am looking for funded postdoctoral positions starting between July and September 2027** in medical imaging AI, computer vision, or image restoration. I also welcome conversations about research collaboration and reproducibility. [Email me](mailto:yc37950@um.edu.mo)
+
+[Personal Homepage](https://lzeeorno.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=e_sJH2QAAAAJ) · [LinkedIn](https://www.linkedin.com/in/zhengfuchen/) · [ORCID](https://orcid.org/0009-0001-8589-7026)
+
+## Selected Publications
+
+- **TopoMamba: Topology-Aware Scanning and Fusion for Segmenting Heterogeneous Medical Visual Media** — ACM Multimedia, 2026 · First author · [Paper](https://doi.org/10.1145/3767308.3835246) · [Code](https://github.com/lzeeorno/TopoMamba)
+- **Seeing Text Clearly in the Dark: Unifying Localization and Enhancement via Deep Morphological Synergy** — IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026 (Early Access) · Co-author · [Paper](https://doi.org/10.1109/TPAMI.2026.3753279)
+- **Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation** — AAAI, 2026 · Co-author · [Paper](https://doi.org/10.1609/aaai.v40i15.38301)
+- **HBFormer: A Hybrid-Bridge Transformer for Microtumor and Miniature Organ Segmentation** — IEEE BIBM, 2025 · First author · [Paper](https://doi.org/10.1109/BIBM66473.2025.11357226) · [Code](https://github.com/lzeeorno/HBFormer-AFFSegNet)
+- **MPCM-RRG: Multi-modal Prompt Collaboration Mechanism for Radiology Report Generation** — Journal of Biomedical Informatics, 2025 · Co-author · [Paper](https://doi.org/10.1016/j.jbi.2025.104912)
+- **Adaptive Skeleton Prompt Tuning for Cross-Dataset 3D Human Pose Estimation** — IEEE ICASSP, 2025 · Co-author · [Paper](https://doi.org/10.1109/ICASSP49660.2025.10890436)
+- **SMAFormer: Synergistic Multi-Attention Transformer for Medical Image Segmentation** — IEEE BIBM, 2024 · First author · [Paper](https://doi.org/10.1109/BIBM62325.2024.10822736) · [Code](https://github.com/lzeeorno/SMAFormer)
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
