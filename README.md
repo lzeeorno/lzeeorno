@@ -2,7 +2,7 @@
 
 I am a PhD candidate in Computer Science at the University of Macau, expecting to graduate in June 2027.
 
-My research spans medical image analysis, including label-efficient segmentation, landmark and anomaly detection, and radiotherapy dose prediction. I also work on image restoration, text recognition, and multimodal learning for radiology report generation. I study bilevel optimization, transfer learning, continual learning, and test-time adaptation, and explore medical AI agents and self-evolving agents for scientific research.
+Medical image analysis (label-efficient segmentation, landmark and anomaly detection, and radiotherapy dose prediction). Multimodal learning for radiology report generation. Image restoration, text recognition, transfer learning, continual learning, test-time adaptation, and bilevel optimization. Medical AI agents and self-evolving agents for scientific research.
 
 At the Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, I developed a prototype for liver tumor needle trajectory planning and contributed to medical image registration and software for interventional robotics.
 
