@@ -1,6 +1,6 @@
 # Fuchen Zheng
 
-I am a PhD candidate in Computer Science at the University of Macau, expecting to graduate in June 2027. My research focuses on label-efficient medical image segmentation, image restoration, and test-time adaptation. I also work on multimodal learning for radiology report generation. At the Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, I developed a prototype for liver tumor needle trajectory planning and contributed to medical image registration and software for interventional robotics.
+I am a PhD candidate in Computer Science at the University of Macau, expecting to graduate in June 2027. My research spans label-efficient medical image segmentation, image restoration, and text recognition. I study bilevel optimization, transfer learning, and test-time adaptation. I also explore medical AI agents. My work on multimodal learning includes radiology report generation. At the Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, I developed a prototype for liver tumor needle trajectory planning and contributed to medical image registration and software for interventional robotics.
 
 **I am looking for funded postdoctoral positions starting between July and September 2027** in medical imaging AI, computer vision, or image restoration. I also welcome conversations about research collaboration and reproducibility. [Email me](mailto:yc37950@um.edu.mo)
 
